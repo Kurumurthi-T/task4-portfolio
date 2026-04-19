@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #222;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Skills */
+.skill {
+    margin: 10px 20px;
+}
+
+.bar {
+    background: #333;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.bar div {
+    height: 10px;
+    background: #00c9a7;
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+}
+
+.card a {
+    color: #00c9a7;
+}
+
+/* Light Mode */
+.light {
+    background: white;
+    color: black;
+}
